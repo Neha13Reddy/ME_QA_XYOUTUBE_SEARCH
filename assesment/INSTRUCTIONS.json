@@ -196,6 +196,23 @@
           "success_out": "Clicked on the News tab",
           "hint": "Ensure that you clicked the news tab"
         },
+        {
+          "validations": [
+            {
+              "object_notation": "COMMAND",
+              "operator": "contains",
+              "expected_value": "GetElementText"
+            },
+            {
+              "object_notation": "RESPONSE",
+              "operator": "contains",
+              "expected_value": "GetElementText"
+            }
+          ],
+          "join": "AND",
+          "success_out": "Found the element to be add up: number of likes on a post",
+          "hint": "Ensure that you summed up the number of likes on each post"
+        }
       ]
     }
       ]
